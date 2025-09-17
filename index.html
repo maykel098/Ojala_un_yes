@@ -69,9 +69,9 @@
 </head>
 <body>
   <div id="app">
-    <h1>💖💖💖💖</h1>
+    <h1></h1>
     <div id="text">
-    Hola… Maddy, si estás viendo esto, es porque reuní todo mi valor para decirte algo muy especial.
+    Bueno, si estás viendo esto, es porque reuní todo mi valor para decirte algo muy especial.
 Antes de que todo comience, solo puedes elegir una vez, y si quieres pensarlo, no elijas ninguna opción 
 hasta que sepa qué decisión vas a elegir; vuelve a abrir el enlace. Recuerda que, mientras no elijas una 
 respuesta, podrás recargar la página todas las veces que tú quieras hasta que elijas una respuesta. 
@@ -173,6 +173,9 @@ Todos esos meses compartiendo risas y palabras en nuestros chats fueron algunos 
       fadeOutAndType(texto);
     }
 
+
+
+    
     // Al cargar, si ya respondió, mostrar resultado automáticamente
     window.onload = () => {
       const respuesta = localStorage.getItem('respuesta');
@@ -180,6 +183,9 @@ Todos esos meses compartiendo risas y palabras en nuestros chats fueron algunos 
         mostrarResultado(respuesta);
       }
     };
+
+    
+    
 
     // 🎉 Lluvia de corazones
     function startHearts() {
